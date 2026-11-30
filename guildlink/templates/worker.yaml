@@ -29,10 +29,10 @@ spec:
           env:
             - name: VALKEY_URL
               value: "redis://{{ .Release.Name }}-valkey:6379"
-            - name: ADDRESS
+            - name: SERVER_ADDRESS
               value: {{ .Values.config.worker.address | quote }}
             {{- with .Values.config.worker.hostname }}
-            - name: HOSTNAME
+            - name: SERVER_HOSTNAME
               value: {{ . | quote }}
             {{- end }}
             {{- include "guildlink.extraEnv" (dict "root" . "component" "worker") | nindent 12 }}
