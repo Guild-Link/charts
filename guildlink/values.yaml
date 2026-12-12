@@ -1,5 +1,5 @@
 images:
-  guildlink: ghcr.io/guild-link/guildlink@sha256:e3060f9ca4fc29e1b76a5d3bc6ac874fb40be7018d37efa7d60657b2e0c750d7
+  guildlink: ghcr.io/guild-link/guildlink@sha256:6512f95bcb5eb5ecaae2309373bff982985a770409886e286023ff86867b158b
   worker-rs: ghcr.io/guild-link/worker-rs@sha256:dce89220a70ab4cb1019344734fe85277be59f68482fd1b637af1d27fd9fde72
   valkey: valkey/valkey:latest
 config:
